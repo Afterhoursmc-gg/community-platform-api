@@ -1,0 +1,12 @@
+{
+  "name": "community-platform-api",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Small API for community member profiles, roles and announcements.",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}
